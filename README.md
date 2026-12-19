@@ -1,6 +1,6 @@
 # Hi, I'm Katelyn!
 
-I'm an Information Systems Cybersecurity graduate currently pursuing a B.A.T. in Cybersecurity at Collin College.
+I'm an A.A.S. Information Systems Cybersecurity graduate currently pursuing a B.A.T. in Cybersecurity at Collin College.
 
 I'm interested in network security, cybersecurity operations, infrastructure, and security monitoring. I enjoy building hands-on projects and learning how systems work through practical experience.
 
